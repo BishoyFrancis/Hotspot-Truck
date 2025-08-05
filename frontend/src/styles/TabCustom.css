@@ -1,0 +1,42 @@
+.MuiTabs-root{
+    margin: 20px 0px;
+    font-size: 3rem;
+    width: 96%;
+}
+
+.MuiTabs-indicator{
+   background-color: #FFF !important;
+   z-index: -1;
+}
+
+
+.MuiTabs-root button{
+    color:black;
+    font-family: monospace;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border-radius: 20px;
+    border: 2px solid #800000;
+}
+
+.Mui-selected{
+    background-color: #800000 !important;
+    color: white !important;
+}
+
+.Mui-selected>span{
+    color: black !important;
+    font-weight: 900;
+}
+
+.MuiTabs-flexContainer{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ gap: 2%;
+}
+
+.MuiTabs-indicator{
+    color:aqua
+}
+

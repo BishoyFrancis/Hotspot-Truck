@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'monospace', sans-serif;
+}
+
+.open-check-card{
+    border-radius: 1rem;
+    box-shadow: 0 0 100px rgba(0, 0, 0, 0.3);
+}
+
+.open-check-card-header{
+    padding: 3vh;
+    background-color: #800000 !important;
+    display: flex;
+    justify-content: space-between;
+    gap: 5vw;
+    align-items: center;
+}
+
+.check-number{
+    color: #FFF !important;
+    font-weight: 900 !important;
+}
+
+.check-status{
+    color: #FFF !important;
+    font-weight: 900 !important;
+}
